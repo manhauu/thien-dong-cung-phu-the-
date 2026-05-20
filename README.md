@@ -25,7 +25,7 @@ Cách cục này chủ về vợ/chồng của đương số là người có ng
 
 ### Thiên Đồng, Hóa Kỵ đồng cung
 
-Cách cục sao Thiên Đồng cung Phu Thê có thêm Hóa Kỵ đi cùng, không thể hiện ý nghĩa tốt đẹp. Cụ thể, cách cục này chủ về những điều tiếng, mâu thuẫn, tình cảm phai nhạt. Đặc biệt, khi luận giải kết hợp với **[sao Thiên Cơ cung Phu Thê](https://telegra.ph/Thien-co-cung-phu-the-06-21)**, yếu tố cảm xúc và tâm lý trong hôn nhân lại càng dễ biến động, khiến quan hệ vợ chồng khó đạt được sự ổn định lâu dài.
+Cách cục sao Thiên Đồng cung Phu Thê có thêm Hóa Kỵ đi cùng, không thể hiện ý nghĩa tốt đẹp. Cụ thể, cách cục này chủ về những điều tiếng, mâu thuẫn, tình cảm phai nhạt. Đặc biệt, khi luận giải kết hợp với **[sao Thiên Cơ cung Phu Thê](https://telegra.ph/Sao-Thien-Co-cung-Phu-The-Hon-nhan-day-bien-dong-05-20)**, yếu tố cảm xúc và tâm lý trong hôn nhân lại càng dễ biến động, khiến quan hệ vợ chồng khó đạt được sự ổn định lâu dài.
 
 Nếu đương số là nữ thì chủ về một cuộc hôn nhân hữu danh vô thực. Tức là có thể người chồng đang lừa dối đương số về tình trạng hôn nhân của bản thân trước khi đăng ký. Ngoài ra, cách cục này cũng có thể chủ về chồng đương số là người có sức khỏe kém; dễ bị đau ốm bệnh tật.
 
